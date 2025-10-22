@@ -1,0 +1,23 @@
+{
+  "name": "server-express",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PyEdoardo/server-express.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PyEdoardo/server-express/issues"
+  },
+  "homepage": "https://github.com/PyEdoardo/server-express#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
